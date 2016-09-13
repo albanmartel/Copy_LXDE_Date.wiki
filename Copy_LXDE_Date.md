@@ -33,6 +33,8 @@ __after downloading__
 
 click on the clock lxpanel --->__parameters__---> __action line__
 
+![lxpanl clock parameters](https://github.com/albanmartel/Copy_LXDE_Date/raw/master/Edit_Digital_Clock_Configuration_Window.png)
+
 complete the fields of action by: 
 
     selectDate
